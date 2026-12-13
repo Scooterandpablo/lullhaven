@@ -66,3 +66,5 @@ footer {
     --soft: #222b25;
   }
 }
+
+.summary { margin: 14px 0 18px; padding: 12px 14px; border-left: 4px solid var(--link); background: var(--soft); border-radius: 8px; }
