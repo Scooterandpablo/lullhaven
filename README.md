@@ -10,6 +10,8 @@ Live site: https://scooterandpablo.github.io/lullhaven/
 - [Warranty Buddy — Privacy](https://scooterandpablo.github.io/lullhaven/warranty-buddy/privacy/)
 - [Warranty Buddy — Terms](https://scooterandpablo.github.io/lullhaven/warranty-buddy/terms/)
 - [Warranty Buddy — Support](https://scooterandpablo.github.io/lullhaven/warranty-buddy/support/)
+- [Aussie Tradie Calculator — Privacy](https://scooterandpablo.github.io/lullhaven/aussie-tradie-calculator/privacy/)
+- [Aussie Tradie Calculator — Support](https://scooterandpablo.github.io/lullhaven/aussie-tradie-calculator/support/)
 
 This repository contains only these static pages. It has no app source code and no secrets.
 
