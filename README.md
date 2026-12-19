@@ -4,9 +4,9 @@ Public privacy, terms and support pages for Lullhaven apps, hosted on free GitHu
 
 Live site: https://scooterandpablo.github.io/lullhaven/
 
-- [QuietLoop: Sleep Sounds — Privacy](https://scooterandpablo.github.io/lullhaven/quietloop/privacy/)
-- [QuietLoop: Sleep Sounds — Terms](https://scooterandpablo.github.io/lullhaven/quietloop/terms/)
-- [QuietLoop: Sleep Sounds — Support](https://scooterandpablo.github.io/lullhaven/quietloop/support/)
+- [Lullhaven — Privacy](https://scooterandpablo.github.io/lullhaven/quietloop/privacy/)
+- [Lullhaven — Terms](https://scooterandpablo.github.io/lullhaven/quietloop/terms/)
+- [Lullhaven — Support](https://scooterandpablo.github.io/lullhaven/quietloop/support/)
 - [Warranty Buddy — Privacy](https://scooterandpablo.github.io/lullhaven/warranty-buddy/privacy/)
 - [Warranty Buddy — Terms](https://scooterandpablo.github.io/lullhaven/warranty-buddy/terms/)
 - [Warranty Buddy — Support](https://scooterandpablo.github.io/lullhaven/warranty-buddy/support/)
